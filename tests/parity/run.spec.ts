@@ -27,7 +27,7 @@ describe("parity (upstream snapshot)", () => {
   if (fixtures.length === 0) {
     it("has fixtures captured", () => {
       expect.fail(
-        `No fixtures found under ${FIXTURES_DIR}. Run "node scripts/parity-capture.js".`
+        `No fixtures found under ${FIXTURES_DIR}. Run "npm run capture".`
       );
     });
     return;
@@ -54,7 +54,7 @@ describe("parity (upstream snapshot)", () => {
             `  expected: ${path.relative(process.cwd(), path.join(dir, "expected.svg"))}\n` +
             `  actual:   ${path.relative(process.cwd(), actualPath)}\n` +
             `Diff the two files to see what changed. If the change is intentional, ` +
-            `regenerate via "node scripts/parity-capture.js".`
+            `regenerate via "npm run capture".`
         );
       }
     });
