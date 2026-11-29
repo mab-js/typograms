@@ -30,6 +30,7 @@
   ],
   "scripts": {
     "build": "tsup && cp dist/typograms.iife.js docs/typograms.js && cp NOTICE docs/NOTICE && cp LICENSE docs/LICENSE",
+    "prepare": "tsup",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run tests/parity/run.spec.ts",

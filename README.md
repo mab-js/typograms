@@ -100,11 +100,18 @@ the `<script type="text/typogram">` convention -- which the CLI neutralizes
 internally.)
 
 `.typo` is the recommended file extension by convention; the CLI accepts any
-filename. Running the CLI via `npx` against an unpublished fork release:
+filename.
+
+The fork is not on npm, but `npx` can run the CLI straight from GitHub. npm
+builds `dist/` from source during the install (via the `prepare` script), so
+the first run takes a little while:
 
 ```
 npx github:mab-js/typograms diagram.typo > diagram.svg
 ```
+
+Append `#<tag>` or `#<commit>` to the spec to pin a version instead of
+tracking `main`.
 
 ## Embedding in MIT-licensed downstream repos
 
@@ -133,6 +140,10 @@ The consuming repo's `LICENSE` stays MIT.
 npm install
 npm run build
 ```
+
+`npm install` also builds `dist/` through the `prepare` script; `npm run
+build` additionally refreshes the copies of the IIFE bundle, `NOTICE`, and
+`LICENSE` under `docs/` that GitHub Pages serves.
 
 The build emits four artifacts to `dist/`:
 
