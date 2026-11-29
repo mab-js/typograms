@@ -158,10 +158,12 @@ Additional scripts:
 
 - `npm run lint` -- ESLint over `src/` and tests.
 - `npm run typecheck` -- `tsc --noEmit`.
-- `npm test` -- vitest run of the main suite.
-- `npm run test:parity` -- the snapshot suite that pins behavior against
-  the `upstream-archive` reference outputs.
-- `npm run test:all` -- both suites.
+- `npm test` / `npm run test:parity` -- the snapshot suite that pins
+  rendered output byte-for-byte against the `upstream-archive` reference
+  (see [`tests/parity/README.md`](tests/parity/README.md)).
+- `npm run test:all` -- every vitest spec under `tests/`; today that is
+  the same parity suite.
+- `npm run capture` -- regenerate the parity fixtures from `docs/*.html`.
 
 To iterate on the CLI against your local checkout, run `npm link` from this
 repo after `npm run build`. That drops a `typograms` shim on your `PATH`
