@@ -42,7 +42,7 @@ Options:
   -v, --version         Show version and exit
 `;
 
-const VERSION = "0.2.0";
+const VERSION = "1.0.0";
 
 function fail(message: string): never {
   process.stderr.write(`typograms: ${message}\n`);
