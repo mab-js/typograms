@@ -4,8 +4,9 @@ Modifications Copyright 2026 Matthew Burton
 
 Originally developed by Google as google/typograms
 (https://github.com/google/typograms), licensed under Apache License 2.0.
-Archived by Google on January 21, 2025. Rewritten in TypeScript with
-modifications, bug fixes, and ongoing maintenance by Matthew Burton,
-2026 onward.
+Archived by Google on January 21, 2025. Rewritten in TypeScript and
+maintained by Matthew Burton, 2026 onward. Modifications cover the build
+and test toolchain, packaging, and a new command-line renderer; rendered
+output is unchanged from the final upstream commit.
 
 This product includes software developed by Google.
