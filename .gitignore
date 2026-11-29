@@ -9,6 +9,9 @@ node_modules/
 # Fork-private planning notes — kept local, not part of the repo history.
 planning/
 
+# Claude Code worktrees: isolated local checkouts, never part of the repo.
+.claude/worktrees/
+
 # Parity-harness failure artifacts: written next to each fixture on mismatch.
 tests/fixtures/*/actual.svg
 
